@@ -5,7 +5,7 @@ description = "Prognos stream processing: OEM normalisation, validation, dedupli
 requires-python = ">=3.12,<3.14"
 dependencies = [
     "prognos-common",
-    "orjson>=3.10",
+    "orjson>=3.13.0",
     "confluent-kafka>=2.6",
     "prometheus-client>=0.21",
     "psycopg[binary]>=3.2",
